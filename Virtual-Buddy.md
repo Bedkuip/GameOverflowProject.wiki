@@ -57,4 +57,5 @@ Here you can see how well you did:
 * Survival Time
 * Total Money Gained
 * Total Money Spent
+
 If you are not pleased with the stats you can always press "Try again?" to be taken back to the Title Menu and try again.
