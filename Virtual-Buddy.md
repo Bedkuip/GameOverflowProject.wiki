@@ -50,6 +50,7 @@ Here you can see:
 * Mini Scroll View of your inventory to access the consumables faster
 
 Within the inventory clicking food type items increases food and happiness, clicking health type items increases health and happiness.
+Your pets expression changes depending on your current stats. When you reach a critical point, you will be warned.
 
 
 Upon reaching health value 0 you have reached the Game Over screen.
