@@ -28,7 +28,8 @@ To see full progress refer to [Backlog](https://github.com/Bedkuip/GameOverflowP
 Upon launching the game you are met with the Title Menu
 Here you have two options:
 * Start Game - You will be given the option to name your pet.
-* Settings - You will gain the option to toggle Fullscreen and set volume sound.
+* Settings - You will gain the option to toggle Fullscreen and set Volume sound.
+
 
 Upon pressing Start Game you will have to name your pet and press enter.
 Press Confirm to accept your chosen name.
@@ -37,7 +38,18 @@ Now it is time to hatch your pet. Click a bunch of times to crack the egg until 
 After hatching click Continue to begin the game.
 
 
+You have entered the Main Screen.
+Here you can see:
+* Your pet name
+* 3 Main stats Top to down: Health, Food and Happiness
+* Settings on top left which also give you the option to return to Title Screen
+* Money count
+* Flying money bundle which you can click to gain money
+* Shop Icon which you can click to open up shop to purchase food and health items
+* Inventory which you can click to open and consume items which you've purchased by clicking them
+* Mini Scroll View of your inventory to access the consumables faster
 
+Within the inventory clicking food type items increases food and happiness, clicking health type items increases health and happiness.
 
 
 Upon reaching health value 0 you have reached the Game Over screen.
@@ -45,3 +57,4 @@ Here you can see how well you did:
 * Survival Time
 * Total Money Gained
 * Total Money Spent
+If you are not pleased with the stats you can always press "Try again?" to be taken back to the Title Menu and try again.
