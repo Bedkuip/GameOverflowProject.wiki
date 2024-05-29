@@ -5,8 +5,8 @@ Dominykas Čičiūnas, Gabrielė Korovkinaitė, Lukas Šiugždinis, Andrius Mač
 ## Project summary
 
 Virtual Buddy is a video game about taking care of your very own virtual pet. 
-Keep him well fed, make sure his health doesn't drop to 0! 
-Try to survive as long as you can.
+Keep him well fed and make sure his health doesn't drop to 0.
+Try to survive as long as you can!
 
 ## Technical summary
 
